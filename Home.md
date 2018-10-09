@@ -70,3 +70,13 @@ Create new connection > Select `SSH` option
 sudo vi /private/etc/hosts
 104.248.63.224  betterstudentrecruiting.com
 
+
+---
+
+### Oct 09 2018
+
+Create symlink for local test campaigns
+
+```
+ln -sf /home/forge/betterstudentrecruiting.com/storage/app/public/campaigns /home/forge/betterstudentrecruiting.com/public
+```
